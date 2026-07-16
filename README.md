@@ -19,8 +19,9 @@
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 💼 I'm currently working on: **💻 Developing a **
-- 🌱 I'm currently learning: **📚 Exploring Zustand**
+- 💼 I'm currently working on: **💻 Developing a Phishing Awareness Simulation Tool**
+- 🌱 I'm currently learning: **📚 Exploring C language**
+- ✏️ Side hustle: **Painting**
 
  **<h3 align="left">Skills</h3>**
 
