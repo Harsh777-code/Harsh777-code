@@ -1,82 +1,112 @@
 <div align="center">
 
-<img src="https://static.wixstatic.com/media/53fad0_ce0704caa0174d6aa9b2b8101a62fa77~mv2.gif" alt="Hi, my name is Harsh Ratnaparkhi" width="100%" />
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · harsh777-code</sub></p>
+<h1>Harsh Ratnaparkhi</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-# 👋 Hi, I'm Harsh Ratnaparkhi
-
-**Full-Stack Developer | IT Engineering Student | Cybersecurity Enthusiast**
-
-Building useful software, exploring cybersecurity, and sharing what I learn.
-
-![Profile views](https://komarev.com/ghpvc/?username=Harsh777-code&label=Profile%20views&color=0e75b6&style=flat)
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harsh777-code)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshratnaparkhi/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshratnparkhi@gmail.com)
-
+<p><a href="https://github.com/harsh777-code">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/222401661?u=1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0&amp;v=4" width="180" alt="Harsh Ratnaparkhi GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-## About Me
+<h2>What teams can evaluate quickly</h2>
 
-I'm an Information Technology engineering student passionate about **software development, full-stack web development, and cybersecurity**. I enjoy building practical applications, learning how systems work, and improving my skills through hands-on projects.
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>18 contributions · 6 active days</p></td>
+</tr>
+</table>
 
-- 📚 **Currently learning:** C programming and cybersecurity concepts
-- 🛠️ **Interested in:** Backend development, networking, Linux, and open-source software
-- 🎨 **Side interest:** Painting
+<h2>Proof at a glance</h2>
 
-## Projects
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>18</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-### 🔐 [Website Security Scanner](https://github.com/Harsh777-code/website-security-scanner)
-A Python-based tool that checks websites for HTTP security headers, TLS configuration, exposed paths, and common security misconfigurations.
-
-**Tech:** Python
-
-### 🔑 [Password Security Analyzer](https://github.com/Harsh777-code/password-security-analyzer)
-A Python project for evaluating password strength and helping users understand password security.
-
-**Tech:** Python
-
-### 📁 [Smart File Organizer](https://github.com/Harsh777-code/Smart_File_Organizer)
-A Python desktop application that automatically organizes files into categorized folders based on their file extensions.
-
-**Tech:** Python, CustomTkinter
-
-### 🛒 [Amazon-like E-commerce Website](https://github.com/Harsh777-code)
-A full-stack e-commerce website project built with React, APIs, and MongoDB. *(Add the specific repository link here when available.)*
-
-**Tech:** React, JavaScript, APIs, MongoDB
-
-## Skills & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harsh777-code"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Harsh Ratnaparkhi GitHub proof metrics" />
+</picture></a>
 </p>
 
-## GitHub Stats
+<h2>Selected work</h2>
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&repos=harsh777-code%2Fwebsite-security-scanner%2Charsh777-code%2Fpassword-security-analyzer%2Charsh777-code%2FHarsh777-code%2Charsh777-code%2FSmart_File_Organizer&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&repos=harsh777-code%2Fwebsite-security-scanner%2Charsh777-code%2Fpassword-security-analyzer%2Charsh777-code%2FHarsh777-code%2Charsh777-code%2FSmart_File_Organizer&v=recruiter-projects-1&mode=dark" width="100%" alt="Harsh Ratnaparkhi selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Harsh777-code/website-security-scanner">website-security-scanner</a></h3>
+<p>A Python-based website security scanner that analyzes HTTP security headers, TLS configuration, exposed paths, and common security misconfigurations.</p>
+<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Harsh777-code/website-security-scanner">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Harsh777-code&show_icons=true&theme=react&hide_border=false" alt="Harsh's GitHub stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh777-code&layout=compact&theme=react&hide_border=false" alt="Harsh's most used languages" />
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Harsh777-code/password-security-analyzer">password-security-analyzer</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Harsh777-code/Harsh777-code">Harsh777-code</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Harsh777-code/Smart_File_Organizer">Smart_File_Organizer</a></h3><p>A Python desktop application that automatically organizes files into categorized folders based on their extensions using CustomTkinter.</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Harsh777-code&theme=react&hide_border=false&date_format=M+j%5B%2C+Y%5D" alt="Harsh's GitHub streak" />
+<h2>Technical toolkit</h2>
 
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Harsh Ratnaparkhi technology stack" />
+</picture>
+</p>
 
----
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>Python</strong><br /><sub>84% of public code</sub></td>
+<td width="25%" align="center"><strong>JavaScript</strong><br /><sub>10% of public code</sub></td>
+<td width="25%" align="center"><strong>CSS</strong><br /><sub>4% of public code</sub></td>
+<td width="25%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
 
-<div align="center">
+<h2>Consistency signal</h2>
 
-### Let's connect and build something useful!
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=harsh777-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222401661%3Fu%3D1f423f9a27ff6d60cd0e12a9b2d44dc0a84847a0%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Harsh Ratnaparkhi contribution activity" />
+</picture>
+</p>
 
-[GitHub](https://github.com/Harsh777-code) · [LinkedIn](https://www.linkedin.com/in/harshratnaparkhi/) · [Email](mailto:harshratnparkhi@gmail.com)
+<hr />
 
-</div>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/harsh777-code">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Harsh Ratnaparkhi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harsh777-code">GitSkins</a></sub></p>
